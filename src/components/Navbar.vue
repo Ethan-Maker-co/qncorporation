@@ -46,7 +46,7 @@ const items = [
   },
   {
     label: "Terms of Service",
-    command: () => router.push("/term-of-services"),
+    command: () => router.push("/termsofservice"),
     class:
       'relative after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[3px] after:bg-[#5A58E9] after:transition-all hover:after:w-full',
   },
@@ -64,19 +64,13 @@ const items = [
   },
   {
     label: "Privacy Policy",
-    command: () => router.push("/policy"),
+    command: () => router.push("/privacy-policy"),
     class:
       'relative after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[3px] after:bg-[#5A58E9] after:transition-all hover:after:w-full',
   },
   {
-    label: "Setup Guide",
-    command: () => router.push("/setup"),
-    class:
-      'relative after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[3px] after:bg-[#5A58E9] after:transition-all hover:after:w-full',
-  },
-  {
-    label: "Pricing",
-    command: () => router.push("/pricing"),
+    label: "Data Deletion",
+    command: () => router.push("/data-deletion"),
     class:
       'relative after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[3px] after:bg-[#5A58E9] after:transition-all hover:after:w-full',
   },
